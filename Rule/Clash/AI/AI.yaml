@@ -1,15 +1,15 @@
 # NAME: AI
 # POLICY: 人工智能
 # BEHAVIOR: classical
-# UPDATED: 2026-12-25 03:01:29 UTC
-# DOMAIN: 184
+# UPDATED: 2026-12-26 00:08:06 UTC
+# DOMAIN: 188
 # DOMAIN-KEYWORD: 20
-# DOMAIN-SUFFIX: 401
+# DOMAIN-SUFFIX: 402
 # IP-ASN: 2
 # IP-CIDR: 5
 # IP-CIDR6: 2
 # PROCESS-NAME: 24
-# TOTAL: 638
+# TOTAL: 643
 payload:
   - DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
   - DOMAIN,ai-gateway.vercel.sh
@@ -17,6 +17,7 @@ payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,aicode.googleapis.com
   - DOMAIN,aida.googleapis.com
   - DOMAIN,aigc.s3.amazonaws.com
   - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
@@ -26,6 +27,8 @@ payload:
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -116,6 +119,7 @@ payload:
   - DOMAIN,js.stripe.com
   - DOMAIN,jules.google.com
   - DOMAIN,kieai.redpandaai.co
+  - DOMAIN,labstailwind.pa.googleapis.com
   - DOMAIN,lh3.googleusercontent.com
   - DOMAIN,lh5.googleusercontent.com
   - DOMAIN,llama.developer.meta.com
@@ -200,6 +204,7 @@ payload:
   - DOMAIN-SUFFIX,ai.azure.com
   - DOMAIN-SUFFIX,ai.cloudflare.com
   - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,ai.studio
@@ -625,8 +630,8 @@ payload:
   - PROCESS-NAME,ChatGPT
   - PROCESS-NAME,chatgpt
   - PROCESS-NAME,ChatGPT.exe
-  - PROCESS-NAME,claude
   - PROCESS-NAME,Claude
+  - PROCESS-NAME,claude
   - PROCESS-NAME,claude.exe
   - PROCESS-NAME,Claude.exe
   - PROCESS-NAME,Codex
@@ -634,8 +639,8 @@ payload:
   - PROCESS-NAME,Codex.exe
   - PROCESS-NAME,codex.exe
   - PROCESS-NAME,cowork-svc.exe
-  - PROCESS-NAME,cursor
   - PROCESS-NAME,Cursor
+  - PROCESS-NAME,cursor
   - PROCESS-NAME,Cursor.exe
   - PROCESS-NAME,Windsurf
   - PROCESS-NAME,windsurf

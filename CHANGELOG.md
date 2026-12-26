@@ -2,6 +2,25 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2026-12-26 08:08 (UTC+8)
+
+### AI (人工智能) [+5 / -0]
+
+- `+ DOMAIN-SUFFIX,ai.dev`
+- `+ DOMAIN,aicode.googleapis.com`
+- `+ DOMAIN,alkalimakersuiteapplets.pa.clients.google.com`
+- `+ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com`
+- `+ DOMAIN,labstailwind.pa.googleapis.com`
+
+### ChinaMax_Domain (全球直连) [+0 / -1]
+
+- `- .e-cig-market.com`
+
+### ASN.China (DIRECT) [+2 / -0]
+
+- `+ IP-ASN,217728`
+- `+ IP-ASN,217748`
+
 ## 2026-12-25 11:42 (UTC+8)
 
 ### ChinaMax_Domain (全球直连) [+0 / -4]

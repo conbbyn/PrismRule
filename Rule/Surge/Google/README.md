@@ -2,7 +2,7 @@
 
 - **策略组**：`谷歌服务`
 - **规则总数**：847 条
-- **更新时间**：2026-12-25 03:42:24 UTC
+- **更新时间**：2026-12-26 00:08:06 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Google/Google.list
 
 ## Surge 配置
@@ -35,4 +35,4 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Goo
 
 > 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **95** 条规则。
 
-> 已剔除拆分至其他策略组的子服务规则（YouTube / YouTubeMusic / Gemini）共 **181** 条。
+> 已剔除拆分至其他策略组的子服务规则（YouTube / YouTubeMusic / Gemini）共 **182** 条。

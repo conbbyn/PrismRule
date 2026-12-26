@@ -1,15 +1,15 @@
 # NAME: AI
 # POLICY: 人工智能
-# UPDATED: 2026-12-25 03:01:29 UTC
-# DOMAIN: 184
+# UPDATED: 2026-12-26 00:08:06 UTC
+# DOMAIN: 188
 # DOMAIN-KEYWORD: 20
-# DOMAIN-SUFFIX: 401
+# DOMAIN-SUFFIX: 402
 # IP-ASN: 2
 # IP-CIDR: 5
 # IP-CIDR6: 2
 # PROCESS-NAME: 24
 # URL-REGEX: 1
-# TOTAL: 639
+# TOTAL: 644
 # SOURCE: https://raw.githubusercontent.com/laobanbiefangcu/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Claude/Claude.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Copilot/Copilot.list
@@ -21,6 +21,7 @@ DOMAIN,ai.developer.meta.com
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
@@ -30,6 +31,8 @@ DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -120,6 +123,7 @@ DOMAIN,integrate.api.nvidia.com
 DOMAIN,js.stripe.com
 DOMAIN,jules.google.com
 DOMAIN,kieai.redpandaai.co
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lh3.googleusercontent.com
 DOMAIN,lh5.googleusercontent.com
 DOMAIN,llama.developer.meta.com
@@ -204,6 +208,7 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
@@ -629,8 +634,8 @@ PROCESS-NAME,Augment.exe
 PROCESS-NAME,ChatGPT
 PROCESS-NAME,chatgpt
 PROCESS-NAME,ChatGPT.exe
-PROCESS-NAME,claude
 PROCESS-NAME,Claude
+PROCESS-NAME,claude
 PROCESS-NAME,claude.exe
 PROCESS-NAME,Claude.exe
 PROCESS-NAME,Codex
@@ -638,8 +643,8 @@ PROCESS-NAME,codex
 PROCESS-NAME,Codex.exe
 PROCESS-NAME,codex.exe
 PROCESS-NAME,cowork-svc.exe
-PROCESS-NAME,cursor
 PROCESS-NAME,Cursor
+PROCESS-NAME,cursor
 PROCESS-NAME,Cursor.exe
 PROCESS-NAME,Windsurf
 PROCESS-NAME,windsurf
