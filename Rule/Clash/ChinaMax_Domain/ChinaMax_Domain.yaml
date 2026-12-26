@@ -1,10 +1,10 @@
 # NAME: ChinaMax_Domain
 # POLICY: 全球直连
 # BEHAVIOR: domain
-# UPDATED: 2026-12-26 00:08:06 UTC
+# UPDATED: 2026-12-26 23:41:40 UTC
 # DOMAIN: 272
-# DOMAIN-SUFFIX: 110761
-# TOTAL: 111033
+# DOMAIN-SUFFIX: 110751
+# TOTAL: 111023
 payload:
   - +.0.zone
   - +.00.net
@@ -851,7 +851,6 @@ payload:
   - +.0ape4t08268.xin
   - +.0axoa626262.xin
   - +.0b8ky116130.xin
-  - +.0bdfe52341114.beer
   - +.0bjasw18181.xin
   - +.0bke7a16362.xin
   - +.0bmfo404187.xin
@@ -2176,7 +2175,6 @@ payload:
   - +.18daxue.com
   - +.18dx.com
   - +.18ebank.com
-  - +.18fd54f1b1114.beer
   - +.18fzl.com
   - +.18guanjia.com
   - +.18imall.com
@@ -6236,7 +6234,6 @@ payload:
   - +.666532.xyz
   - +.666546.xyz
   - +.666548.xyz
-  - +.6666343ac4.shop
   - +.6666519.net
   - +.66666.host
   - +.666666.host
@@ -6601,7 +6598,6 @@ payload:
   - +.719400.com
   - +.71acg.com
   - +.71acg.net
-  - +.71b394ce11114.beer
   - +.71baomu.com
   - +.71baomu.net
   - +.71big.net
@@ -12411,7 +12407,6 @@ payload:
   - +.b1bj.com
   - +.b1n.net
   - +.b23.tv
-  - +.b230756fa1114.beer
   - +.b2b-builder.com
   - +.b2b.biz
   - +.b2b123.com
@@ -24836,7 +24831,6 @@ payload:
   - +.ctyunwaf1.com
   - +.ctzb.com
   - +.ctzcdn.com
-  - +.ctzcdn.net
   - +.ctzg.com
   - +.cu-air.com
   - +.cu5gaia.com
@@ -29501,7 +29495,6 @@ payload:
   - +.e4008.com
   - +.e4e4c4415fd53198.com
   - +.e5413.com
-  - +.e5865f69dee0.xyz
   - +.e5hc.com
   - +.e5n.com
   - +.e600.com
@@ -48463,7 +48456,6 @@ payload:
   - +.ikunac.com
   - +.ikuncdnfb.com
   - +.ikunpay.com
-  - +.ikupan.me
   - +.ikutu.com
   - +.ikuuu.one
   - +.ikvoaxzw.com
@@ -56219,7 +56211,6 @@ payload:
   - +.kqopg.app
   - +.kqqy.com
   - +.kqw.com
-  - +.kqwh231122.com
   - +.kqwlxxjs.com
   - +.kqzlzx.com
   - +.kqzp.net
@@ -58274,7 +58265,6 @@ payload:
   - +.lfzhaopin.com
   - +.lg-lg.com
   - +.lg-pump.com
-  - +.lg1024.com
   - +.lg198.com
   - +.lg5.co
   - +.lg5.com

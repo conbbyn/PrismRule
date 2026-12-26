@@ -1,15 +1,15 @@
 # NAME: AI
 # POLICY: 人工智能
-# UPDATED: 2026-12-26 00:08:06 UTC
+# UPDATED: 2026-12-26 23:41:40 UTC
 # DOMAIN: 188
 # DOMAIN-KEYWORD: 20
-# DOMAIN-SUFFIX: 402
+# DOMAIN-SUFFIX: 398
 # IP-ASN: 2
 # IP-CIDR: 5
 # IP-CIDR6: 2
 # PROCESS-NAME: 24
 # URL-REGEX: 1
-# TOTAL: 644
+# TOTAL: 640
 # SOURCE: https://raw.githubusercontent.com/laobanbiefangcu/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Claude/Claude.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Copilot/Copilot.list
@@ -212,8 +212,6 @@ DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
@@ -421,7 +419,6 @@ DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,krea.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,lcicat.org
@@ -528,7 +525,6 @@ DOMAIN-SUFFIX,replit.app
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,replit.dev
 DOMAIN-SUFFIX,riffusion.com
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,seaart.ai
@@ -625,17 +621,17 @@ DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 DOMAIN-KEYWORD,siri
 DOMAIN-KEYWORD,wrtn
-PROCESS-NAME,Antigravity
 PROCESS-NAME,antigravity
+PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,Augment
 PROCESS-NAME,augment
 PROCESS-NAME,Augment.exe
-PROCESS-NAME,ChatGPT
 PROCESS-NAME,chatgpt
+PROCESS-NAME,ChatGPT
 PROCESS-NAME,ChatGPT.exe
-PROCESS-NAME,Claude
 PROCESS-NAME,claude
+PROCESS-NAME,Claude
 PROCESS-NAME,claude.exe
 PROCESS-NAME,Claude.exe
 PROCESS-NAME,Codex
@@ -643,11 +639,11 @@ PROCESS-NAME,codex
 PROCESS-NAME,Codex.exe
 PROCESS-NAME,codex.exe
 PROCESS-NAME,cowork-svc.exe
-PROCESS-NAME,Cursor
 PROCESS-NAME,cursor
+PROCESS-NAME,Cursor
 PROCESS-NAME,Cursor.exe
-PROCESS-NAME,Windsurf
 PROCESS-NAME,windsurf
+PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf.exe
 URL-REGEX,^https?://chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com(?::\d+)?(?:/|$)
 IP-ASN,399358,no-resolve

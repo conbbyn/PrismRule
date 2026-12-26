@@ -1,8 +1,8 @@
 # AI
 
 - **策略组**：`人工智能`
-- **规则总数**：644 条
-- **更新时间**：2026-12-26 00:08:06 UTC
+- **规则总数**：640 条
+- **更新时间**：2026-12-26 23:41:40 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/AI/AI.list
 
 ## Surge 配置
@@ -17,13 +17,13 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/AI/
 |---|---:|
 | DOMAIN | 188 |
 | DOMAIN-KEYWORD | 20 |
-| DOMAIN-SUFFIX | 402 |
+| DOMAIN-SUFFIX | 398 |
 | IP-ASN | 2 |
 | IP-CIDR | 5 |
 | IP-CIDR6 | 2 |
 | PROCESS-NAME | 24 |
 | URL-REGEX | 1 |
-| **TOTAL** | **644** |
+| **TOTAL** | **640** |
 
 ## 来源列表
 
@@ -33,4 +33,4 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/AI/
 - [Gemini](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Gemini/Gemini.list)
 - [AI](https://raw.githubusercontent.com/laobanbiefangcu/ios_rule_script/master/rule/Surge/AI/AI.list)
 
-> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **791** 条规则。
+> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **787** 条规则。

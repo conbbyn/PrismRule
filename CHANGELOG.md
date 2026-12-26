@@ -2,6 +2,28 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2026-12-27 07:41 (UTC+8)
+
+### AI (人工智能) [+0 / -4]
+
+- `- DOMAIN-SUFFIX,aicode.googleapis.com`
+- `- DOMAIN-SUFFIX,aida.googleapis.com`
+- `- DOMAIN-SUFFIX,labstailwind.pa.googleapis.com`
+- `- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com`
+
+### ChinaMax_Domain (全球直连) [+0 / -10]
+
+- `- .0bdfe52341114.beer`
+- `- .18fd54f1b1114.beer`
+- `- .6666343ac4.shop`
+- `- .71b394ce11114.beer`
+- `- .b230756fa1114.beer`
+- `- .ctzcdn.net`
+- `- .e5865f69dee0.xyz`
+- `- .ikupan.me`
+- `- .kqwh231122.com`
+- `- .lg1024.com`
+
 ## 2026-12-26 08:08 (UTC+8)
 
 ### AI (人工智能) [+5 / -0]
