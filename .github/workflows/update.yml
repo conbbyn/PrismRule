@@ -32,6 +32,8 @@ jobs:
           mkdir -p ref
           git clone --depth 1 https://github.com/Valiumlove/MultiClientProxyCore.git ref/MultiClientProxyCore || echo "::warning::Failed to clone MultiClientProxyCore, continuing without it"
           git clone --depth 1 https://github.com/SynlenceLab/SynlenceRule.git ref/SynlenceRule || echo "::warning::Failed to clone SynlenceRule, continuing without it"
+          git clone --depth 1 https://github.com/conbbyn/ios_rule_script.git ref/conbbyn_ios_rule_script || echo "::warning::Failed to clone conbbyn/ios_rule_script, will fallback to HTTP"
+          git clone --depth 1 https://github.com/laobanbiefangcu/ios_rule_script.git ref/laobanbiefangcu_ios_rule_script || echo "::warning::Failed to clone laobanbiefangcu/ios_rule_script, will fallback to HTTP"
 
       - name: Build Surge & Clash rulesets
         shell: pwsh

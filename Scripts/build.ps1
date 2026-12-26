@@ -103,26 +103,47 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
     }
 }
 
-# ---------------------------------------------------------------- 2. download
+# ---------------------------------------------------------------- 2. download (优先从 ref/<owner>_<repo> 本地浅克隆读取, 避免 150+ 次 raw.githubusercontent.com 请求触发 503)
 if (-not $NoDownload) {
     try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 } catch {}
-    if ($PSVersionTable.PSVersion.Major -ge 7) {
-        $failed = $entries | ForEach-Object -Parallel {
-            $e = $_
-            for ($try = 1; $try -le 5; $try++) {
-                try { Invoke-WebRequest -Uri $e.Url -OutFile $e.Cache -TimeoutSec 60; return }
-                catch {
-                    if ($try -eq 5) { return "下载失败: $($e.Url) $_" }
-                    Start-Sleep ($try * 3)
+    $needHttp = New-Object System.Collections.ArrayList
+    $localHits = 0
+    foreach ($e in $entries) {
+        $copied = $false
+        if ($e.Url -match '^https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/[^/]+/(.+)$') {
+            $repoDir = Join-Path $root ("ref/$($Matches[1])_$($Matches[2])")
+            if (Test-Path $repoDir) {
+                $relPath  = [Uri]::UnescapeDataString($Matches[3])
+                $localSrc = Join-Path $repoDir $relPath
+                if (Test-Path $localSrc) {
+                    Copy-Item -LiteralPath $localSrc -Destination $e.Cache -Force
+                    $localHits++
+                    $copied = $true
                 }
             }
-        } -ThrottleLimit 8
-        if ($failed) { throw ($failed -join "`n") }
-    } else {
-        foreach ($e in $entries) {
-            for ($try = 1; $try -le 5; $try++) {
-                try { Invoke-WebRequest -Uri $e.Url -OutFile $e.Cache -UseBasicParsing -TimeoutSec 60; break }
-                catch { if ($try -eq 5) { throw "下载失败: $($e.Url) $_" }; Start-Sleep ($try * 3) }
+        }
+        if (-not $copied) { [void]$needHttp.Add($e) }
+    }
+    if ($localHits -gt 0) { Write-Host ("Sources: {0} from local git clone, {1} via HTTP." -f $localHits, $needHttp.Count) }
+    if ($needHttp.Count -gt 0) {
+        if ($PSVersionTable.PSVersion.Major -ge 7) {
+            $failed = $needHttp | ForEach-Object -Parallel {
+                $e = $_
+                for ($try = 1; $try -le 5; $try++) {
+                    try { Invoke-WebRequest -Uri $e.Url -OutFile $e.Cache -TimeoutSec 60; return }
+                    catch {
+                        if ($try -eq 5) { return "下载失败: $($e.Url) $_" }
+                        Start-Sleep ($try * 3)
+                    }
+                }
+            } -ThrottleLimit 4
+            if ($failed) { throw ($failed -join "`n") }
+        } else {
+            foreach ($e in $needHttp) {
+                for ($try = 1; $try -le 5; $try++) {
+                    try { Invoke-WebRequest -Uri $e.Url -OutFile $e.Cache -UseBasicParsing -TimeoutSec 60; break }
+                    catch { if ($try -eq 5) { throw "下载失败: $($e.Url) $_" }; Start-Sleep ($try * 3) }
+                }
             }
         }
     }
