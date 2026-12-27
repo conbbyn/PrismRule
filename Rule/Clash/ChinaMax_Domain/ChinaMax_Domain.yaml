@@ -1,10 +1,10 @@
 # NAME: ChinaMax_Domain
 # POLICY: 全球直连
 # BEHAVIOR: domain
-# UPDATED: 2026-12-26 23:41:40 UTC
+# UPDATED: 2026-12-27 23:53:10 UTC
 # DOMAIN: 272
-# DOMAIN-SUFFIX: 110751
-# TOTAL: 111023
+# DOMAIN-SUFFIX: 110744
+# TOTAL: 111016
 payload:
   - +.0.zone
   - +.00.net
@@ -2670,7 +2670,6 @@ payload:
   - +.2280.com
   - +.2281wa.ren
   - +.2288.org
-  - +.2288116ab4.shop
   - +.2288job.com
   - +.228job.com
   - +.229.com
@@ -35765,7 +35764,6 @@ payload:
   - +.gfnormal04ai.com
   - +.gfnormal04ak.com
   - +.gfnormal04am.com
-  - +.gfnormal04an.com
   - +.gfnormal04ao.com
   - +.gfnormal04ar.com
   - +.gfnormal05ad.com
@@ -35826,7 +35824,6 @@ payload:
   - +.gfvip02ad.com
   - +.gfvip02af.com
   - +.gfvip02aj.com
-  - +.gfvip02at.com
   - +.gfvip03ab.com
   - +.gfvip03ac.com
   - +.gfvip03ad.com
@@ -52298,7 +52295,6 @@ payload:
   - +.jixunlyq.com
   - +.jiyi.art
   - +.jiyi.biz
-  - +.jiyi.top
   - +.jiyida-logistics.com
   - +.jiyifa.com
   - +.jiyikj.com
@@ -53164,7 +53160,6 @@ payload:
   - +.js165.com
   - +.js3.org
   - +.js3n.com
-  - +.js7xc.com
   - +.js9499.com
   - +.js96008.com
   - +.js96777.com
@@ -60963,7 +60958,6 @@ payload:
   - +.lzghmy.com
   - +.lzgjcxkj.com
   - +.lzgjschool.com
-  - +.lzgkyq.com
   - +.lzgm.com
   - +.lzgps.com
   - +.lzh2020.com
@@ -89922,7 +89916,6 @@ payload:
   - +.vk6.me
   - +.vk8.co
   - +.vkaijiang.com
-  - +.vkbaby.com
   - +.vkehu.com
   - +.vkemai.com
   - +.vkjsq.com

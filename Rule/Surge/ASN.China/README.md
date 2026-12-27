@@ -1,8 +1,8 @@
 # ASN.China
 
 - **策略组**：`DIRECT`
-- **规则总数**：5449 条
-- **更新时间**：2026-12-26 00:08:06 UTC
+- **规则总数**：5450 条
+- **更新时间**：2026-12-27 23:53:10 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/ASN.China/ASN.China.list
 
 ## Surge 配置
@@ -15,8 +15,8 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/ASN
 
 | 类型 | 数量 |
 |---|---:|
-| IP-ASN | 5449 |
-| **TOTAL** | **5449** |
+| IP-ASN | 5450 |
+| **TOTAL** | **5450** |
 
 ## 来源列表
 

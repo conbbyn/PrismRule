@@ -2,6 +2,22 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2026-12-28 07:53 (UTC+8)
+
+### ChinaMax_Domain (全球直连) [+0 / -7]
+
+- `- .2288116ab4.shop`
+- `- .gfnormal04an.com`
+- `- .gfvip02at.com`
+- `- .jiyi.top`
+- `- .js7xc.com`
+- `- .lzgkyq.com`
+- `- .vkbaby.com`
+
+### ASN.China (DIRECT) [+1 / -0]
+
+- `+ IP-ASN,217694`
+
 ## 2026-12-27 07:41 (UTC+8)
 
 ### AI (人工智能) [+0 / -4]
