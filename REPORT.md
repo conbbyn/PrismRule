@@ -1,6 +1,6 @@
 # 合并报告
 
-生成时间: 2026-12-27 23:53:10 UTC
+生成时间: 2026-12-29 02:59:42 UTC
 
 原规则集: 157 个 → 合并后: 23 个（全部 23 个均由本库托管并跟随上游自动更新）
 
@@ -9,14 +9,14 @@
 | Reject (未合并) | REJECT-NO-DROP | 1 | 49 | 0 | +0 | -0 | **49** |
 | DouYin | DIRECT | 1 | 34 | 0 | +77 | -0 | **111** |
 | Block (未合并) | 全球拦截 | 1 | 137 | 0 | +0 | -0 | **137** |
-| AI | 人工智能 | 5 | 272 | 62 | +787 | -0 | **640** |
+| AI | 人工智能 | 5 | 272 | 62 | +789 | -0 | **642** |
 | Proxy | 节点选择 | 14 | 1138 | 8 | +0 | -0 | **1128** |
 | Porn | 节点选择 | 1 | 72 | 1 | +6477 | -0 | **6548** |
 | GlobalMedia | 环球影视 | 30 | 2190 | 98 | +579 | -0 | **2621** |
 | Music | 无损音乐 | 6 | 88 | 1 | +18 | -0 | **105** |
 | Telegram | 电报信息 | 1 | 46 | 0 | +34 | -0 | **80** |
-| YouTube | 油管视频 | 2 | 195 | 4 | +5 | -0 | **195** |
-| Google | 谷歌服务 | 6 | 771 | 6 | +95 | -182 | **847** |
+| YouTube | 油管视频 | 2 | 195 | 4 | +21 | -0 | **211** |
+| Google | 谷歌服务 | 6 | 771 | 6 | +95 | -194 | **847** |
 | TikTok | 国外抖音 | 1 | 40 | 0 | +36 | -0 | **76** |
 | Finance | 金融交易 | 2 | 658 | 1 | +142 | -0 | **785** |
 | Apple | 苹果服务 | 19 | 4669 | 2868 | +48 | -29 | **1820** |
@@ -27,7 +27,7 @@
 | PrivateTracker (未合并) | PT下载 | 1 | 544 | 0 | +0 | -0 | **544** |
 | Direct (未合并) | 全球直连 | 1 | 120 | 0 | +0 | -0 | **120** |
 | China | 全球直连 | 34 | 3986 | 402 | +3449 | -0 | **7033** |
-| ChinaMax_Domain | 全球直连 | 2 | 218520 | 105535 | +0 | -0 | **111016** |
+| ChinaMax_Domain | 全球直连 | 2 | 218520 | 105535 | +0 | -0 | **110967** |
 | ASN.China | DIRECT | 3 | 15651 | 10124 | +0 | -0 | **5450** |
 
 ## 合并组成
@@ -48,7 +48,7 @@
 
 ## 从大厂合集中剔除的子服务规则
 
-### Google (剔除 YouTube, YouTubeMusic, Gemini 共 182 条)
+### Google (剔除 YouTube, YouTubeMusic, Gemini 共 194 条)
 
 - `DOMAIN-SUFFIX,ai.dev`
 - `DOMAIN-SUFFIX,ai.studio`
@@ -88,11 +88,15 @@
 - `DOMAIN-SUFFIX,youtube.co.id`
 - `DOMAIN-SUFFIX,youtube.co.il`
 - `DOMAIN-SUFFIX,youtube.co.in`
+- `DOMAIN-SUFFIX,youtube.co.it`
 - `DOMAIN-SUFFIX,youtube.co.jp`
 - `DOMAIN-SUFFIX,youtube.co.ke`
 - `DOMAIN-SUFFIX,youtube.co.kr`
 - `DOMAIN-SUFFIX,youtube.co.ma`
+- `DOMAIN-SUFFIX,youtube.co.me`
+- `DOMAIN-SUFFIX,youtube.co.nl`
 - `DOMAIN-SUFFIX,youtube.co.nz`
+- `DOMAIN-SUFFIX,youtube.co.rs`
 - `DOMAIN-SUFFIX,youtube.co.th`
 - `DOMAIN-SUFFIX,youtube.co.tz`
 - `DOMAIN-SUFFIX,youtube.co.ug`
@@ -110,6 +114,7 @@
 - `DOMAIN-SUFFIX,youtube.com.br`
 - `DOMAIN-SUFFIX,youtube.com.by`
 - `DOMAIN-SUFFIX,youtube.com.co`
+- `DOMAIN-SUFFIX,youtube.com.cy`
 - `DOMAIN-SUFFIX,youtube.com.do`
 - `DOMAIN-SUFFIX,youtube.com.ec`
 - `DOMAIN-SUFFIX,youtube.com.ee`
@@ -123,6 +128,7 @@
 - `DOMAIN-SUFFIX,youtube.com.hr`
 - `DOMAIN-SUFFIX,youtube.com.jm`
 - `DOMAIN-SUFFIX,youtube.com.jo`
+- `DOMAIN-SUFFIX,youtube.com.kh`
 - `DOMAIN-SUFFIX,youtube.com.kw`
 - `DOMAIN-SUFFIX,youtube.com.lb`
 - `DOMAIN-SUFFIX,youtube.com.lv`
@@ -163,8 +169,10 @@
 - `DOMAIN-SUFFIX,youtube.gr`
 - `DOMAIN-SUFFIX,youtube.gt`
 - `DOMAIN-SUFFIX,youtube.hk`
+- `DOMAIN-SUFFIX,youtube.hn`
 - `DOMAIN-SUFFIX,youtube.hr`
 - `DOMAIN-SUFFIX,youtube.hu`
+- `DOMAIN-SUFFIX,youtube.id`
 - `DOMAIN-SUFFIX,youtube.ie`
 - `DOMAIN-SUFFIX,youtube.in`
 - `DOMAIN-SUFFIX,youtube.iq`
@@ -175,6 +183,7 @@
 - `DOMAIN-SUFFIX,youtube.kr`
 - `DOMAIN-SUFFIX,youtube.kz`
 - `DOMAIN-SUFFIX,youtube.la`
+- `DOMAIN-SUFFIX,youtube.li`
 - `DOMAIN-SUFFIX,youtube.lk`
 - `DOMAIN-SUFFIX,youtube.lt`
 - `DOMAIN-SUFFIX,youtube.lu`
@@ -216,6 +225,7 @@
 - `DOMAIN-SUFFIX,youtube.ug`
 - `DOMAIN-SUFFIX,youtube.uy`
 - `DOMAIN-SUFFIX,youtube.vn`
+- `DOMAIN-SUFFIX,youtubebrandcast.com`
 - `DOMAIN-SUFFIX,youtubeeducation.com`
 - `DOMAIN-SUFFIX,youtubefanfest.com`
 - `DOMAIN-SUFFIX,youtubegaming.com`
@@ -227,6 +237,8 @@
 - `DOMAIN-SUFFIX,youtubego.in`
 - `DOMAIN-SUFFIX,youtubekids.com`
 - `DOMAIN-SUFFIX,youtubemobilesupport.com`
+- `DOMAIN-SUFFIX,youtubemusic.com`
+- `DOMAIN-SUFFIX,youtubetv.com`
 - `DOMAIN-SUFFIX,yt.be`
 - `DOMAIN-SUFFIX,ytimg.com`
 - `IP-CIDR,172.110.32.0/21,no-resolve`

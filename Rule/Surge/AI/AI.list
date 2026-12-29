@@ -1,15 +1,15 @@
 # NAME: AI
 # POLICY: 人工智能
-# UPDATED: 2026-12-26 23:41:40 UTC
-# DOMAIN: 188
+# UPDATED: 2026-12-29 02:59:42 UTC
+# DOMAIN: 189
 # DOMAIN-KEYWORD: 20
-# DOMAIN-SUFFIX: 398
+# DOMAIN-SUFFIX: 399
 # IP-ASN: 2
 # IP-CIDR: 5
 # IP-CIDR6: 2
 # PROCESS-NAME: 24
 # URL-REGEX: 1
-# TOTAL: 640
+# TOTAL: 642
 # SOURCE: https://raw.githubusercontent.com/laobanbiefangcu/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Claude/Claude.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Copilot/Copilot.list
@@ -187,6 +187,7 @@ DOMAIN,speech.azure.us
 DOMAIN,speech.microsoft.com
 DOMAIN,static.aiquickdraw.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tempfile.aiquickdraw.com
@@ -548,6 +549,7 @@ DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
 DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
@@ -627,23 +629,23 @@ PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,Augment
 PROCESS-NAME,augment
 PROCESS-NAME,Augment.exe
-PROCESS-NAME,chatgpt
 PROCESS-NAME,ChatGPT
+PROCESS-NAME,chatgpt
 PROCESS-NAME,ChatGPT.exe
-PROCESS-NAME,claude
 PROCESS-NAME,Claude
-PROCESS-NAME,claude.exe
+PROCESS-NAME,claude
 PROCESS-NAME,Claude.exe
-PROCESS-NAME,Codex
+PROCESS-NAME,claude.exe
 PROCESS-NAME,codex
+PROCESS-NAME,Codex
 PROCESS-NAME,Codex.exe
 PROCESS-NAME,codex.exe
 PROCESS-NAME,cowork-svc.exe
-PROCESS-NAME,cursor
 PROCESS-NAME,Cursor
+PROCESS-NAME,cursor
 PROCESS-NAME,Cursor.exe
-PROCESS-NAME,windsurf
 PROCESS-NAME,Windsurf
+PROCESS-NAME,windsurf
 PROCESS-NAME,Windsurf.exe
 URL-REGEX,^https?://chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com(?::\d+)?(?:/|$)
 IP-ASN,399358,no-resolve

@@ -2,6 +2,84 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2026-12-29 10:59 (UTC+8)
+
+### AI (人工智能) [+2 / -0]
+
+- `+ DOMAIN-SUFFIX,stitch.google.com`
+- `+ DOMAIN,stitch.googleapis.com`
+
+### YouTube (油管视频) [+16 / -0]
+
+- `+ DOMAIN-SUFFIX,youtube.co.it`
+- `+ DOMAIN-SUFFIX,youtube.co.me`
+- `+ DOMAIN-SUFFIX,youtube.co.ni`
+- `+ DOMAIN-SUFFIX,youtube.co.nl`
+- `+ DOMAIN-SUFFIX,youtube.co.rs`
+- `+ DOMAIN-SUFFIX,youtube.com.cy`
+- `+ DOMAIN-SUFFIX,youtube.com.kh`
+- `+ DOMAIN-SUFFIX,youtube.ec`
+- `+ DOMAIN-SUFFIX,youtube.hn`
+- `+ DOMAIN-SUFFIX,youtube.id`
+- `+ DOMAIN-SUFFIX,youtube.li`
+- `+ DOMAIN-SUFFIX,youtubebrandcast.com`
+- `+ DOMAIN-SUFFIX,youtubemusic.com`
+- `+ DOMAIN-SUFFIX,youtubetv.com`
+- `+ DOMAIN,jnn-pa.googleapis.com`
+- `+ DOMAIN,wide-youtube.l.google.com`
+
+### ChinaMax_Domain (全球直连) [+0 / -49]
+
+- `- .0142f5348f8cd094.com`
+- `- .0918f5dadde012c3.com`
+- `- .0e0c2e9e94622290.com`
+- `- .0ee18d4c192243b3.com`
+- `- .2ee8565103abf121.com`
+- `- .44440fd0d212bb76.com`
+- `- .4957b5fd7265b790.com`
+- `- .551d811bb4ddf283.com`
+- `- .6044faac164dbe06.com`
+- `- .6122cec31dfe86dd.com`
+- `- .72535276268b14e0.com`
+- `- .75a8f8759fc99775.com`
+- `- .7a9b89eb3d333f2c.com`
+- `- .85f46a104256c205.com`
+- `- .87b041a2019314d7.com`
+- `- .897cdb929ebd7ee2.com`
+- `- .8d36745b85e5711c.com`
+- `- .923f92a4e1df1753.com`
+- `- .97bacdab676db530.com`
+- `- .a29e2657018e645b.com`
+- `- .ae3a6d6e09359c15.com`
+- `- .af26a21252823cc6.com`
+- `- .aqvx8mcr392mv7.com`
+- `- .b93df4bea4666064.com`
+- `- .c5bf2b35337761f4.com`
+- `- .c9c855b3da9b3b66.com`
+- `- .d90eeacb0ed722f9.com`
+- `- .d959fb95dd5cc433.com`
+- `- .df321b81208721f1.com`
+- `- .e4e4c4415fd53198.com`
+- `- .ef17145aecd7dd06.com`
+- `- .f08ecb0455f06f18.com`
+- `- .f397350c0958109e.com`
+- `- .f5fa5ff8ef7379ba.com`
+- `- .f79ca805111881f6.com`
+- `- .f9ee74bf602c79cf.com`
+- `- .fast666ioceywit93h8a.com`
+- `- .gr3xuaov74khb.com`
+- `- .gvcr9zaemdzh.com`
+- `- .kuai666trqtauks5ht6x.com`
+- `- .kxstykrgx8z3.com`
+- `- .m4vmsozi62ifz.com`
+- `- .mok8uptsmk19.com`
+- `- .ox5tis8cm7zg82.com`
+- `- .redug8dqjjktoapmdfmqymrvi0iupi.com`
+- `- .shzch12333.com`
+- `- .uw36gicu5xav.com`
+- `- .wmgurt9zka425.com`
+- `- .zvryuq7xg31x5g.com`
+
 ## 2026-12-28 07:53 (UTC+8)
 
 ### ChinaMax_Domain (全球直连) [+0 / -7]
