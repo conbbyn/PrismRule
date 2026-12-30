@@ -1,8 +1,8 @@
 # Microsoft
 
 - **策略组**：`微软服务`
-- **规则总数**：1043 条
-- **更新时间**：2026-12-25 03:42:24 UTC
+- **规则总数**：1045 条
+- **更新时间**：2026-12-30 01:22:52 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Microsoft/Microsoft.list
 
 ## Surge 配置
@@ -17,11 +17,11 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Mic
 |---|---:|
 | DOMAIN | 7 |
 | DOMAIN-KEYWORD | 44 |
-| DOMAIN-SUFFIX | 986 |
+| DOMAIN-SUFFIX | 988 |
 | DOMAIN-WILDCARD | 1 |
 | PROCESS-NAME | 2 |
 | USER-AGENT | 3 |
-| **TOTAL** | **1043** |
+| **TOTAL** | **1045** |
 
 ## 来源列表
 
@@ -32,6 +32,6 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Mic
 - [Teams](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Teams/Teams.list)
 - [Intel](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Intel/Intel.list)
 
-> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **134** 条规则。
+> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **136** 条规则。
 
-> 已剔除拆分至其他策略组的子服务规则（Copilot / GitHub / Xbox）共 **90** 条。
+> 已剔除拆分至其他策略组的子服务规则（Copilot / GitHub / Xbox）共 **91** 条。

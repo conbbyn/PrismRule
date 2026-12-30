@@ -1,13 +1,13 @@
 # NAME: Microsoft
 # POLICY: 微软服务
 # BEHAVIOR: classical
-# UPDATED: 2026-12-23 15:02:04 UTC
+# UPDATED: 2026-12-30 01:22:52 UTC
 # DOMAIN: 7
 # DOMAIN-KEYWORD: 44
-# DOMAIN-SUFFIX: 986
+# DOMAIN-SUFFIX: 988
 # DOMAIN-WILDCARD: 1
 # PROCESS-NAME: 2
-# TOTAL: 1040
+# TOTAL: 1042
 payload:
   - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,edge.activity.windows.com
@@ -124,6 +124,7 @@ payload:
   - DOMAIN-SUFFIX,azurecosmosdb.net
   - DOMAIN-SUFFIX,azurecr-test.cn
   - DOMAIN-SUFFIX,azurecr.cn
+  - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,azuredatabricks.net
   - DOMAIN-SUFFIX,azuredevopslaunch.com
   - DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -310,6 +311,7 @@ payload:
   - DOMAIN-SUFFIX,insidefilms.com
   - DOMAIN-SUFFIX,insiderdevtour.com
   - DOMAIN-SUFFIX,insight.tech
+  - DOMAIN-SUFFIX,int-azure-api.net
   - DOMAIN-SUFFIX,intc.com
   - DOMAIN-SUFFIX,intel
   - DOMAIN-SUFFIX,intel-research.net

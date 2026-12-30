@@ -1,15 +1,15 @@
 # NAME: AI
 # POLICY: 人工智能
 # BEHAVIOR: classical
-# UPDATED: 2026-12-29 02:59:42 UTC
-# DOMAIN: 189
+# UPDATED: 2026-12-30 01:22:52 UTC
+# DOMAIN: 191
 # DOMAIN-KEYWORD: 20
 # DOMAIN-SUFFIX: 399
 # IP-ASN: 2
 # IP-CIDR: 5
 # IP-CIDR6: 2
-# PROCESS-NAME: 24
-# TOTAL: 641
+# PROCESS-NAME: 26
+# TOTAL: 645
 payload:
   - DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
   - DOMAIN,ai-gateway.vercel.sh
@@ -32,6 +32,7 @@ payload:
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.google
   - DOMAIN,antigravity.googleapis.com
@@ -116,6 +117,7 @@ payload:
   - DOMAIN,imagine.meta.com
   - DOMAIN,in.appcenter.ms
   - DOMAIN,integrate.api.nvidia.com
+  - DOMAIN,jetski-webchannel.googleapis.com
   - DOMAIN,js.stripe.com
   - DOMAIN,jules.google.com
   - DOMAIN,kieai.redpandaai.co
@@ -370,6 +372,7 @@ payload:
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,googleusercontent.com
   - DOMAIN-SUFFIX,grammarly.com
   - DOMAIN-SUFFIX,grazie.ai
@@ -432,7 +435,6 @@ payload:
   - DOMAIN-SUFFIX,lovable.app
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lovableproject.com
-  - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
   - DOMAIN-SUFFIX,ls.apple.com
   - DOMAIN-SUFFIX,ltx.io
@@ -619,14 +621,16 @@ payload:
   - DOMAIN-KEYWORD,sift
   - DOMAIN-KEYWORD,siri
   - DOMAIN-KEYWORD,wrtn
-  - PROCESS-NAME,antigravity
+  - PROCESS-NAME,agy
+  - PROCESS-NAME,agy.exe
   - PROCESS-NAME,Antigravity
+  - PROCESS-NAME,antigravity
   - PROCESS-NAME,Antigravity.exe
-  - PROCESS-NAME,Augment
   - PROCESS-NAME,augment
+  - PROCESS-NAME,Augment
   - PROCESS-NAME,Augment.exe
-  - PROCESS-NAME,ChatGPT
   - PROCESS-NAME,chatgpt
+  - PROCESS-NAME,ChatGPT
   - PROCESS-NAME,ChatGPT.exe
   - PROCESS-NAME,Claude
   - PROCESS-NAME,claude
@@ -634,8 +638,8 @@ payload:
   - PROCESS-NAME,claude.exe
   - PROCESS-NAME,codex
   - PROCESS-NAME,Codex
-  - PROCESS-NAME,Codex.exe
   - PROCESS-NAME,codex.exe
+  - PROCESS-NAME,Codex.exe
   - PROCESS-NAME,cowork-svc.exe
   - PROCESS-NAME,Cursor
   - PROCESS-NAME,cursor

@@ -2,8 +2,8 @@
 
 - **策略组**：`人工智能`
 - **Behavior**：`classical`
-- **规则总数**：641 条
-- **更新时间**：2026-12-29 02:59:42 UTC
+- **规则总数**：645 条
+- **更新时间**：2026-12-30 01:22:52 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Clash/AI/AI.yaml
 
 ## Clash / Mihomo 配置
@@ -25,14 +25,14 @@ rules:
 
 | 类型 | 数量 |
 |---|---:|
-| DOMAIN | 189 |
+| DOMAIN | 191 |
 | DOMAIN-KEYWORD | 20 |
 | DOMAIN-SUFFIX | 399 |
 | IP-ASN | 2 |
 | IP-CIDR | 5 |
 | IP-CIDR6 | 2 |
-| PROCESS-NAME | 24 |
-| **TOTAL** | **641** |
+| PROCESS-NAME | 26 |
+| **TOTAL** | **645** |
 
 > 已自动过滤 Clash/Mihomo rule-provider 不支持的 Surge 专属规则（USER-AGENT / URL-REGEX / 复合 OR）共 **1** 条。
 

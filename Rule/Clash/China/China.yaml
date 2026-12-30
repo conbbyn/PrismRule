@@ -1,15 +1,15 @@
 # NAME: China
 # POLICY: 全球直连
 # BEHAVIOR: classical
-# UPDATED: 2026-12-25 00:14:51 UTC
+# UPDATED: 2026-12-30 01:22:52 UTC
 # DOMAIN: 135
 # DOMAIN-KEYWORD: 237
-# DOMAIN-SUFFIX: 6296
+# DOMAIN-SUFFIX: 6302
 # IP-ASN: 1
 # IP-CIDR: 217
 # IP-CIDR6: 93
 # PROCESS-NAME: 12
-# TOTAL: 6991
+# TOTAL: 6997
 payload:
   - DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
   - DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -353,6 +353,7 @@ payload:
   - DOMAIN-SUFFIX,aigcarena.com
   - DOMAIN-SUFFIX,aigclsp.com
   - DOMAIN-SUFFIX,aihst8.com
+  - DOMAIN-SUFFIX,aipage.cn
   - DOMAIN-SUFFIX,aipage.com
   - DOMAIN-SUFFIX,aiqicha.cn
   - DOMAIN-SUFFIX,aiqicha.com
@@ -742,6 +743,7 @@ payload:
   - DOMAIN-SUFFIX,baiduxiaodai.cn
   - DOMAIN-SUFFIX,baiduxiaodai.com
   - DOMAIN-SUFFIX,baiduyangguang.org
+  - DOMAIN-SUFFIX,baiduyijian.com
   - DOMAIN-SUFFIX,baiduyuncdn.cn
   - DOMAIN-SUFFIX,baiduyuncdn.com
   - DOMAIN-SUFFIX,baiduyuncdn.net
@@ -1392,6 +1394,7 @@ payload:
   - DOMAIN-SUFFIX,cunistatic.cn
   - DOMAIN-SUFFIX,cva.com.cn
   - DOMAIN-SUFFIX,cxyfjd.com
+  - DOMAIN-SUFFIX,cysuo.com
   - DOMAIN-SUFFIX,d10a.com
   - DOMAIN-SUFFIX,d11a.com
   - DOMAIN-SUFFIX,d22a.com
@@ -1580,6 +1583,7 @@ payload:
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.cn
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,doubo03.com
@@ -4881,6 +4885,7 @@ payload:
   - DOMAIN-SUFFIX,tencentcloudlab.com
   - DOMAIN-SUFFIX,tencentcloudlive.cn
   - DOMAIN-SUFFIX,tencentcloudlive.com
+  - DOMAIN-SUFFIX,tencentcloudmaas.com
   - DOMAIN-SUFFIX,tencentcloudmarket.com
   - DOMAIN-SUFFIX,tencentcloudmq.cn
   - DOMAIN-SUFFIX,tencentcloudmq.com
@@ -4969,6 +4974,7 @@ payload:
   - DOMAIN-SUFFIX,tencentlink.com
   - DOMAIN-SUFFIX,tencentlkfz.com
   - DOMAIN-SUFFIX,tencentlog.com
+  - DOMAIN-SUFFIX,tencentmaas.com
   - DOMAIN-SUFFIX,tencentmdb.cn
   - DOMAIN-SUFFIX,tencentmdb.com
   - DOMAIN-SUFFIX,tencentmdb.com.cn

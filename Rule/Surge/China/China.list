@@ -1,16 +1,16 @@
 # NAME: China
 # POLICY: 全球直连
-# UPDATED: 2026-12-25 00:14:51 UTC
+# UPDATED: 2026-12-30 01:22:52 UTC
 # DOMAIN: 135
 # DOMAIN-KEYWORD: 237
-# DOMAIN-SUFFIX: 6296
+# DOMAIN-SUFFIX: 6302
 # IP-ASN: 1
 # IP-CIDR: 217
 # IP-CIDR6: 93
 # PROCESS-NAME: 12
 # URL-REGEX: 1
 # USER-AGENT: 41
-# TOTAL: 7033
+# TOTAL: 7039
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Game/TencentLoLMobile/TencentLoLMobile.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Game/GameDownloadCN/GameDownloadCN.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/12306/12306.list
@@ -387,6 +387,7 @@ DOMAIN-SUFFIX,aigc-cloud.com
 DOMAIN-SUFFIX,aigcarena.com
 DOMAIN-SUFFIX,aigclsp.com
 DOMAIN-SUFFIX,aihst8.com
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aiqicha.cn
 DOMAIN-SUFFIX,aiqicha.com
@@ -776,6 +777,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.cn
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -1426,6 +1428,7 @@ DOMAIN-SUFFIX,cunhao.net
 DOMAIN-SUFFIX,cunistatic.cn
 DOMAIN-SUFFIX,cva.com.cn
 DOMAIN-SUFFIX,cxyfjd.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,d10a.com
 DOMAIN-SUFFIX,d11a.com
 DOMAIN-SUFFIX,d22a.com
@@ -1614,6 +1617,7 @@ DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.cn
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com
@@ -4915,6 +4919,7 @@ DOMAIN-SUFFIX,tencentcloudipv6.com
 DOMAIN-SUFFIX,tencentcloudlab.com
 DOMAIN-SUFFIX,tencentcloudlive.cn
 DOMAIN-SUFFIX,tencentcloudlive.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudmq.cn
 DOMAIN-SUFFIX,tencentcloudmq.com
@@ -5003,6 +5008,7 @@ DOMAIN-SUFFIX,tencentlegalservices.com
 DOMAIN-SUFFIX,tencentlink.com
 DOMAIN-SUFFIX,tencentlkfz.com
 DOMAIN-SUFFIX,tencentlog.com
+DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmdb.cn
 DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmdb.com.cn
@@ -6737,8 +6743,8 @@ USER-AGENT,AcFun*
 USER-AGENT,baiduyinyue
 USER-AGENT,bili-inter*
 USER-AGENT,bili*
-USER-AGENT,Bilibili*
 USER-AGENT,bilibili*
+USER-AGENT,Bilibili*
 USER-AGENT,Domestic Media*
 USER-AGENT,DomesticMedia*
 USER-AGENT,iQiyi*
@@ -6764,8 +6770,8 @@ USER-AGENT,walkman*
 USER-AGENT,WeChat*
 USER-AGENT,WeTV*
 USER-AGENT,xiami*
-USER-AGENT,youku*
 USER-AGENT,Youku*
+USER-AGENT,youku*
 USER-AGENT,YYeTs*
 IP-ASN,132203,no-resolve
 IP-CIDR,1.82.220.0/24,no-resolve

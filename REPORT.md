@@ -1,6 +1,6 @@
 # 合并报告
 
-生成时间: 2026-12-29 02:59:42 UTC
+生成时间: 2026-12-30 01:22:52 UTC
 
 原规则集: 157 个 → 合并后: 23 个（全部 23 个均由本库托管并跟随上游自动更新）
 
@@ -9,26 +9,26 @@
 | Reject (未合并) | REJECT-NO-DROP | 1 | 49 | 0 | +0 | -0 | **49** |
 | DouYin | DIRECT | 1 | 34 | 0 | +77 | -0 | **111** |
 | Block (未合并) | 全球拦截 | 1 | 137 | 0 | +0 | -0 | **137** |
-| AI | 人工智能 | 5 | 272 | 62 | +789 | -0 | **642** |
+| AI | 人工智能 | 5 | 272 | 62 | +795 | -0 | **646** |
 | Proxy | 节点选择 | 14 | 1138 | 8 | +0 | -0 | **1128** |
 | Porn | 节点选择 | 1 | 72 | 1 | +6477 | -0 | **6548** |
 | GlobalMedia | 环球影视 | 30 | 2190 | 98 | +579 | -0 | **2621** |
 | Music | 无损音乐 | 6 | 88 | 1 | +18 | -0 | **105** |
 | Telegram | 电报信息 | 1 | 46 | 0 | +34 | -0 | **80** |
 | YouTube | 油管视频 | 2 | 195 | 4 | +21 | -0 | **211** |
-| Google | 谷歌服务 | 6 | 771 | 6 | +95 | -194 | **847** |
+| Google | 谷歌服务 | 6 | 771 | 6 | +95 | -197 | **847** |
 | TikTok | 国外抖音 | 1 | 40 | 0 | +36 | -0 | **76** |
-| Finance | 金融交易 | 2 | 658 | 1 | +142 | -0 | **785** |
+| Finance | 金融交易 | 2 | 658 | 1 | +143 | -0 | **786** |
 | Apple | 苹果服务 | 19 | 4669 | 2868 | +48 | -29 | **1820** |
-| Microsoft | 微软服务 | 6 | 969 | 21 | +134 | -90 | **1043** |
+| Microsoft | 微软服务 | 6 | 969 | 21 | +136 | -91 | **1045** |
 | Speedtest (未合并) | 测速软件 | 1 | 9 | 0 | +0 | -0 | **9** |
 | Game | 数字游戏 | 18 | 1208 | 401 | +742 | -0 | **1549** |
 | Usenet (未合并) | Usenet | 1 | 11 | 0 | +0 | -0 | **11** |
 | PrivateTracker (未合并) | PT下载 | 1 | 544 | 0 | +0 | -0 | **544** |
 | Direct (未合并) | 全球直连 | 1 | 120 | 0 | +0 | -0 | **120** |
-| China | 全球直连 | 34 | 3986 | 402 | +3449 | -0 | **7033** |
-| ChinaMax_Domain | 全球直连 | 2 | 218520 | 105535 | +0 | -0 | **110967** |
-| ASN.China | DIRECT | 3 | 15651 | 10124 | +0 | -0 | **5450** |
+| China | 全球直连 | 34 | 3986 | 402 | +3455 | -0 | **7039** |
+| ChinaMax_Domain | 全球直连 | 2 | 219032 | 105577 | +0 | -0 | **111433** |
+| ASN.China | DIRECT | 3 | 15647 | 10124 | +0 | -0 | **5446** |
 
 ## 合并组成
 
@@ -48,7 +48,7 @@
 
 ## 从大厂合集中剔除的子服务规则
 
-### Google (剔除 YouTube, YouTubeMusic, Gemini 共 194 条)
+### Google (剔除 YouTube, YouTubeMusic, Gemini 共 197 条)
 
 - `DOMAIN-SUFFIX,ai.dev`
 - `DOMAIN-SUFFIX,ai.studio`
@@ -57,6 +57,7 @@
 - `DOMAIN-SUFFIX,gemma.ai`
 - `DOMAIN-SUFFIX,ggpht.cn`
 - `DOMAIN-SUFFIX,ggpht.com`
+- `DOMAIN-SUFFIX,google.ai`
 - `DOMAIN-SUFFIX,googlevideo.com`
 - `DOMAIN-SUFFIX,gvt1.com`
 - `DOMAIN-SUFFIX,gvt2.com`
@@ -94,6 +95,7 @@
 - `DOMAIN-SUFFIX,youtube.co.kr`
 - `DOMAIN-SUFFIX,youtube.co.ma`
 - `DOMAIN-SUFFIX,youtube.co.me`
+- `DOMAIN-SUFFIX,youtube.co.ni`
 - `DOMAIN-SUFFIX,youtube.co.nl`
 - `DOMAIN-SUFFIX,youtube.co.nz`
 - `DOMAIN-SUFFIX,youtube.co.rs`
@@ -161,6 +163,7 @@
 - `DOMAIN-SUFFIX,youtube.cz`
 - `DOMAIN-SUFFIX,youtube.de`
 - `DOMAIN-SUFFIX,youtube.dk`
+- `DOMAIN-SUFFIX,youtube.ec`
 - `DOMAIN-SUFFIX,youtube.ee`
 - `DOMAIN-SUFFIX,youtube.es`
 - `DOMAIN-SUFFIX,youtube.fi`
@@ -245,7 +248,7 @@
 - `IP-CIDR,216.73.80.0/20,no-resolve`
 - `IP-CIDR6,2620:120:e000::/40,no-resolve`
 
-### Microsoft (剔除 Copilot, GitHub, Xbox 共 90 条)
+### Microsoft (剔除 Copilot, GitHub, Xbox 共 91 条)
 
 - `DOMAIN-KEYWORD,xbox`
 - `DOMAIN-KEYWORD,xbox360`
@@ -337,6 +340,7 @@
 - `DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com`
 - `DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com`
 - `DOMAIN,location.microsoft.com`
+- `URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$)`
 
 ### Apple (剔除 AppleMusic, AppleTV 共 29 条)
 

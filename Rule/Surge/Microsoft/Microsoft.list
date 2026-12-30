@@ -1,13 +1,13 @@
 # NAME: Microsoft
 # POLICY: 微软服务
-# UPDATED: 2026-12-23 15:02:04 UTC
+# UPDATED: 2026-12-30 01:22:52 UTC
 # DOMAIN: 7
 # DOMAIN-KEYWORD: 44
-# DOMAIN-SUFFIX: 986
+# DOMAIN-SUFFIX: 988
 # DOMAIN-WILDCARD: 1
 # PROCESS-NAME: 2
 # USER-AGENT: 3
-# TOTAL: 1043
+# TOTAL: 1045
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/MicrosoftEdge/MicrosoftEdge.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list
@@ -129,6 +129,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -315,6 +316,7 @@ DOMAIN-SUFFIX,ingads.com
 DOMAIN-SUFFIX,insidefilms.com
 DOMAIN-SUFFIX,insiderdevtour.com
 DOMAIN-SUFFIX,insight.tech
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intc.com
 DOMAIN-SUFFIX,intel
 DOMAIN-SUFFIX,intel-research.net

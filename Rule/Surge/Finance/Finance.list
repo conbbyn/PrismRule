@@ -1,12 +1,12 @@
 # NAME: Finance
 # POLICY: 金融交易
-# UPDATED: 2026-12-23 14:49:30 UTC
+# UPDATED: 2026-12-30 01:22:52 UTC
 # DOMAIN: 11
 # DOMAIN-KEYWORD: 68
-# DOMAIN-SUFFIX: 702
+# DOMAIN-SUFFIX: 703
 # PROCESS-NAME: 3
 # USER-AGENT: 1
-# TOTAL: 785
+# TOTAL: 786
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/PayPal/PayPal.list
 # SOURCE: https://raw.githubusercontent.com/laobanbiefangcu/ios_rule_script/master/rule/Surge/Crypto/Crypto.list
 DOMAIN,ans-stats.decent.land
@@ -394,6 +394,7 @@ DOMAIN-SUFFIX,mystenlabs.com
 DOMAIN-SUFFIX,mytokenapi.com
 DOMAIN-SUFFIX,mywaytopay.info
 DOMAIN-SUFFIX,mywaytopay.net
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,naviprotocol.io
 DOMAIN-SUFFIX,nexo.com

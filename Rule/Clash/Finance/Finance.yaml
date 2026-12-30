@@ -1,12 +1,12 @@
 # NAME: Finance
 # POLICY: 金融交易
 # BEHAVIOR: classical
-# UPDATED: 2026-12-23 14:49:30 UTC
+# UPDATED: 2026-12-30 01:22:52 UTC
 # DOMAIN: 11
 # DOMAIN-KEYWORD: 68
-# DOMAIN-SUFFIX: 702
+# DOMAIN-SUFFIX: 703
 # PROCESS-NAME: 3
-# TOTAL: 784
+# TOTAL: 785
 payload:
   - DOMAIN,ans-stats.decent.land
   - DOMAIN,bybit-exchange.github.io
@@ -393,6 +393,7 @@ payload:
   - DOMAIN-SUFFIX,mytokenapi.com
   - DOMAIN-SUFFIX,mywaytopay.info
   - DOMAIN-SUFFIX,mywaytopay.net
+  - DOMAIN-SUFFIX,nano.org
   - DOMAIN-SUFFIX,nansen.ai
   - DOMAIN-SUFFIX,naviprotocol.io
   - DOMAIN-SUFFIX,nexo.com

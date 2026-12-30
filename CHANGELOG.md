@@ -2,6 +2,106 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2026-12-30 09:22 (UTC+8)
+
+### AI (人工智能) [+5 / -1]
+
+- `+ DOMAIN-SUFFIX,google.ai`
+- `+ DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app`
+- `+ DOMAIN,jetski-webchannel.googleapis.com`
+- `+ PROCESS-NAME,agy`
+- `+ PROCESS-NAME,agy.exe`
+- `- DOMAIN-SUFFIX,lovart.ai`
+
+### Finance (金融交易) [+1 / -0]
+
+- `+ DOMAIN-SUFFIX,nano.org`
+
+### Microsoft (微软服务) [+2 / -0]
+
+- `+ DOMAIN-SUFFIX,azurecr.io`
+- `+ DOMAIN-SUFFIX,int-azure-api.net`
+
+### China (全球直连) [+6 / -0]
+
+- `+ DOMAIN-SUFFIX,aipage.cn`
+- `+ DOMAIN-SUFFIX,baiduyijian.com`
+- `+ DOMAIN-SUFFIX,cysuo.com`
+- `+ DOMAIN-SUFFIX,doubao.link`
+- `+ DOMAIN-SUFFIX,tencentcloudmaas.com`
+- `+ DOMAIN-SUFFIX,tencentmaas.com`
+
+### ChinaMax_Domain (全球直连) [+472 / -6]
+
+- `+ .4008-517-517.cn`
+- `+ .a.alimama.cn`
+- `+ .a.market.xiaomi.com`
+- `+ .a.youdao.com`
+- `+ .a2z.org.cn`
+- `+ .aaid.umeng.com`
+- `+ .acjs.aliyun.com`
+- `+ .ad-cdn.qingting.fm`
+- `+ .ad-cdn.qtfm.cn`
+- `+ .ad.api.3g.youku.com`
+- `+ .ad.api.mobile.youku.com`
+- `+ .ad.api.moji.com`
+- `+ .ad.browser.qq.com`
+- `+ .ad.cctv.com`
+- `+ .ad.intl.xiaomi.com`
+- `+ .ad.m.iqiyi.com`
+- `+ .ad.mi.com`
+- `+ .ad.mobile.youku.com`
+- `+ .ad.qingting.fm`
+- `+ .ad.qq.com`
+- `+ .ad.qtfm.cn`
+- `+ .ad.qun.qq.com`
+- `+ .ad.sina.com.cn`
+- `+ .ad.tencentmusic.com`
+- `+ .ad.toutiao.com`
+- `+ .ad.us.sinaimg.cn`
+- `+ .ad.weixin.qq.com`
+- `+ .ad.xiaomi.com`
+- `+ .ad1.xiaomi.com`
+- `+ .adash-c.m.taobao.com`
+- `+ .adash-c.ut.taobao.com`
+- `+ .adash-emas.cn-hangzhou.aliyuncs.com`
+- `+ .adash.m.taobao.com`
+- `+ .adash.man.aliyuncs.com`
+- `+ .adashbc.m.taobao.com`
+- `+ .adashbc.ut.taobao.com`
+- `+ .adashx.m.taobao.com`
+- `+ .adashx.ut.amap.com`
+- `+ .adashx.ut.ele.me`
+- `+ .adashx.ut.youku.com`
+- `+ .adashx4ae.ut.taobao.com`
+- `+ .adashx4yt.m.taobao.com`
+- `+ .adashxgc.ut.taobao.com`
+- `+ .adbehavior.ximalaya.com`
+- `+ .adbox.sina.com.cn`
+- `+ .adfilter.imtt.qq.com`
+- `+ .adimg.mobile.sina.cn`
+- `+ .adimg.uve.weibo.com`
+- `+ .adlaunch.qingting.fm`
+- `+ .adlaunch.qtfm.cn`
+- *... 其余新增 422 条省略（完整记录见对应 Git Commit）*
+- `- .asty664.com`
+- `- .hostgw.net`
+- `- .mtkgvip.com`
+- `- .t7805.com`
+- `- .wang`
+- `- ctdsb.clouddiffuse.xyz`
+
+### ASN.China (DIRECT) [+2 / -6]
+
+- `+ IP-ASN,142282`
+- `+ IP-ASN,37939`
+- `- IP-ASN,136955`
+- `- IP-ASN,141172`
+- `- IP-ASN,197817`
+- `- IP-ASN,214207`
+- `- IP-ASN,214740`
+- `- IP-ASN,219397`
+
 ## 2026-12-29 10:59 (UTC+8)
 
 ### AI (人工智能) [+2 / -0]
