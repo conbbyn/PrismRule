@@ -2,6 +2,25 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2026-12-31 09:04 (UTC+8)
+
+### ChinaMax_Domain (全球直连) [+0 / -10]
+
+- `- .5f36b4f39ba574b7.com`
+- `- .bde5fc098b5291bf.com`
+- `- .bjtjhn.com`
+- `- .c2427457b16e03ea.com`
+- `- .c495f3eb10d6cf13.com`
+- `- .d56c84cfb4a786f7.com`
+- `- .meijuq.com`
+- `- .vitamio.net`
+- `- .xn--b0t462i.com`
+- `- .zhongzhide.com`
+
+### ASN.China (DIRECT) [+1 / -0]
+
+- `+ IP-ASN,217679`
+
 ## 2026-12-30 09:22 (UTC+8)
 
 ### AI (人工智能) [+5 / -1]

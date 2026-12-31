@@ -2,8 +2,8 @@
 
 - **策略组**：`DIRECT`
 - **Behavior**：`classical`
-- **规则总数**：5446 条
-- **更新时间**：2026-12-30 01:22:52 UTC
+- **规则总数**：5447 条
+- **更新时间**：2026-12-31 01:04:15 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Clash/ASN.China/ASN.China.yaml
 
 ## Clash / Mihomo 配置
@@ -25,6 +25,6 @@ rules:
 
 | 类型 | 数量 |
 |---|---:|
-| IP-ASN | 5446 |
-| **TOTAL** | **5446** |
+| IP-ASN | 5447 |
+| **TOTAL** | **5447** |
 

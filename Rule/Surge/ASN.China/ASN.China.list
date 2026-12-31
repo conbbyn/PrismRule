@@ -1,8 +1,8 @@
 # NAME: ASN.China
 # POLICY: DIRECT
-# UPDATED: 2026-12-30 01:22:52 UTC
-# IP-ASN: 5446
-# TOTAL: 5446
+# UPDATED: 2026-12-31 01:04:15 UTC
+# IP-ASN: 5447
+# TOTAL: 5447
 # SOURCE: https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list
 # SOURCE: https://raw.githubusercontent.com/Kwisma/ASN-List/main/country/CN/CN_ASN.list
 # SOURCE: https://raw.githubusercontent.com/budaobu/rules/main/lists/cn_asn.list
@@ -5010,6 +5010,7 @@ IP-ASN,216100
 IP-ASN,216173
 IP-ASN,216224
 IP-ASN,216299
+IP-ASN,217679
 IP-ASN,217694
 IP-ASN,217728
 IP-ASN,217748

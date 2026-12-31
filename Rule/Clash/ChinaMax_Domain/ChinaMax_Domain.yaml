@@ -1,10 +1,10 @@
 # NAME: ChinaMax_Domain
 # POLICY: 全球直连
 # BEHAVIOR: domain
-# UPDATED: 2026-12-30 01:22:52 UTC
+# UPDATED: 2026-12-31 01:04:15 UTC
 # DOMAIN: 271
-# DOMAIN-SUFFIX: 111162
-# TOTAL: 111433
+# DOMAIN-SUFFIX: 111152
+# TOTAL: 111423
 payload:
   - +.0.zone
   - +.00.net
@@ -5850,7 +5850,6 @@ payload:
   - +.5er0.com
   - +.5etz.com
   - +.5ewin.com
-  - +.5f36b4f39ba574b7.com
   - +.5f69826526db4f44.com
   - +.5fen.com
   - +.5fun.com
@@ -13487,7 +13486,6 @@ payload:
   - +.bdcn-media.com
   - +.bddhospital.com
   - +.bddlm.com
-  - +.bde5fc098b5291bf.com
   - +.bdebid.com
   - +.bdeceimg.com
   - +.bdeglb.com
@@ -15207,7 +15205,6 @@ payload:
   - +.bjtelecom.net
   - +.bjtieke.com
   - +.bjtitle.com
-  - +.bjtjhn.com
   - +.bjtjw.net
   - +.bjtjzx.com
   - +.bjtkyy.com
@@ -16831,7 +16828,6 @@ payload:
   - +.c1channel.com
   - +.c1km1.com
   - +.c1s.com
-  - +.c2427457b16e03ea.com
   - +.c2h4.org
   - +.c360dn.com
   - +.c3806.com
@@ -16844,7 +16840,6 @@ payload:
   - +.c4008.com
   - +.c437dfd45f96b488.com
   - +.c4752e8a51.vip
-  - +.c495f3eb10d6cf13.com
   - +.c4d.live
   - +.c4datc.com
   - +.c4dcn.com
@@ -25385,7 +25380,6 @@ payload:
   - +.d4ctech.com
   - +.d4z1onkegyrs5.cloudfront.net
   - +.d5168.com
-  - +.d56c84cfb4a786f7.com
   - +.d58.net
   - +.d5power.com
   - +.d5render.com
@@ -62241,7 +62235,6 @@ payload:
   - +.meijiu.com
   - +.meijufans.com
   - +.meijuniao.net
-  - +.meijuq.com
   - +.meijust.com
   - +.meika360.com
   - +.meikai1979.com
@@ -89827,7 +89820,6 @@ payload:
   - +.vitalgen.com
   - +.vitaloffice.life
   - +.vitalxyz.com
-  - +.vitamio.net
   - +.vitamio.org
   - +.vitasoy-chn.com
   - +.vitechliu.com
@@ -97264,7 +97256,6 @@ payload:
   - +.xn--9myo55bi8l.com
   - +.xn--9pr56vfna007k.com
   - +.xn--9pry86bq5ex68c.org
-  - +.xn--b0t462i.com
   - +.xn--b0tp7p3met2a.com
   - +.xn--b0tp7p3met2a.net
   - +.xn--bjq584at06c.shop
@@ -105495,7 +105486,6 @@ payload:
   - +.zhongzhenjiaoyu.com
   - +.zhongzhensen.com
   - +.zhongzhi-faqian.com
-  - +.zhongzhide.com
   - +.zhongzhifaqian.com
   - +.zhongzhiiov.com
   - +.zhongzhilin.com
