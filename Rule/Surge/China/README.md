@@ -1,8 +1,8 @@
 # China
 
 - **策略组**：`全球直连`
-- **规则总数**：7039 条
-- **更新时间**：2026-12-30 01:22:52 UTC
+- **规则总数**：7045 条
+- **更新时间**：2027-01-01 01:26:58 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/China/China.list
 
 ## Surge 配置
@@ -17,14 +17,14 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Chi
 |---|---:|
 | DOMAIN | 135 |
 | DOMAIN-KEYWORD | 237 |
-| DOMAIN-SUFFIX | 6302 |
+| DOMAIN-SUFFIX | 6308 |
 | IP-ASN | 1 |
 | IP-CIDR | 217 |
 | IP-CIDR6 | 93 |
 | PROCESS-NAME | 12 |
 | URL-REGEX | 1 |
 | USER-AGENT | 41 |
-| **TOTAL** | **7039** |
+| **TOTAL** | **7045** |
 
 ## 来源列表
 
@@ -63,4 +63,4 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Chi
 - [XiaoMi](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/XiaoMi/XiaoMi.list)
 - [ByteDance](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/ByteDance/ByteDance.list)
 
-> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **3455** 条规则。
+> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **3461** 条规则。

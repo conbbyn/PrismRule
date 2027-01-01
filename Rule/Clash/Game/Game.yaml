@@ -1,12 +1,12 @@
 # NAME: Game
 # POLICY: 数字游戏
 # BEHAVIOR: classical
-# UPDATED: 2026-12-23 00:28:52 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 145
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 1325
+# DOMAIN-SUFFIX: 1328
 # IP-CIDR: 74
-# TOTAL: 1548
+# TOTAL: 1551
 payload:
   - DOMAIN,a.ppy.sh
   - DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -300,6 +300,7 @@ payload:
   - DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
   - DOMAIN-SUFFIX,blznav.akamaized.net
   - DOMAIN-SUFFIX,blzstatic.cn
+  - DOMAIN-SUFFIX,blzstatic.com
   - DOMAIN-SUFFIX,bnet.163.com
   - DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
   - DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
@@ -585,6 +586,7 @@ payload:
   - DOMAIN-SUFFIX,hutpromos.com
   - DOMAIN-SUFFIX,hycdn.cn
   - DOMAIN-SUFFIX,hycdn.com
+  - DOMAIN-SUFFIX,hyhudong.com
   - DOMAIN-SUFFIX,hypergryph.cn
   - DOMAIN-SUFFIX,hypergryph.com
   - DOMAIN-SUFFIX,hypergryph.com.cn
@@ -695,6 +697,7 @@ payload:
   - DOMAIN-SUFFIX,maindown4399.com
   - DOMAIN-SUFFIX,majsoul-hk-client.cn-hongkong.log.aliyuncs.com
   - DOMAIN-SUFFIX,makearmanotwar.com
+  - DOMAIN-SUFFIX,manjuu.com
   - DOMAIN-SUFFIX,marioandluigidreamteam.com
   - DOMAIN-SUFFIX,mariobroswii.com
   - DOMAIN-SUFFIX,mariokart.cn

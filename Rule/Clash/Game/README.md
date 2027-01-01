@@ -2,8 +2,8 @@
 
 - **策略组**：`数字游戏`
 - **Behavior**：`classical`
-- **规则总数**：1548 条
-- **更新时间**：2026-12-23 00:28:52 UTC
+- **规则总数**：1551 条
+- **更新时间**：2027-01-01 01:26:58 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Clash/Game/Game.yaml
 
 ## Clash / Mihomo 配置
@@ -27,9 +27,9 @@ rules:
 |---|---:|
 | DOMAIN | 145 |
 | DOMAIN-KEYWORD | 4 |
-| DOMAIN-SUFFIX | 1325 |
+| DOMAIN-SUFFIX | 1328 |
 | IP-CIDR | 74 |
-| **TOTAL** | **1548** |
+| **TOTAL** | **1551** |
 
 > 已自动过滤 Clash/Mihomo rule-provider 不支持的 Surge 专属规则（USER-AGENT / URL-REGEX / 复合 OR）共 **1** 条。
 

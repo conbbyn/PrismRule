@@ -1,13 +1,13 @@
 # NAME: Google
 # POLICY: 谷歌服务
 # BEHAVIOR: classical
-# UPDATED: 2026-12-25 00:14:51 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 28
 # DOMAIN-KEYWORD: 8
-# DOMAIN-SUFFIX: 771
+# DOMAIN-SUFFIX: 773
 # IP-CIDR: 28
 # PROCESS-NAME: 8
-# TOTAL: 843
+# TOTAL: 845
 payload:
   - DOMAIN,alt1-mtalk.google.com
   - DOMAIN,alt1.mobile-gtalk.l.google.com
@@ -50,6 +50,7 @@ payload:
   - DOMAIN-SUFFIX,admeld.com
   - DOMAIN-SUFFIX,admob-cn.com
   - DOMAIN-SUFFIX,admob.com
+  - DOMAIN-SUFFIX,adsbygoogle.com
   - DOMAIN-SUFFIX,adsense.com
   - DOMAIN-SUFFIX,adsensecustomsearchads.com
   - DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -551,6 +552,7 @@ payload:
   - DOMAIN-SUFFIX,googlefiber.net
   - DOMAIN-SUFFIX,googlefinland.com
   - DOMAIN-SUFFIX,googleflights-cn.net
+  - DOMAIN-SUFFIX,googlegroups.com
   - DOMAIN-SUFFIX,googlemail.com
   - DOMAIN-SUFFIX,googlemaps.com
   - DOMAIN-SUFFIX,googlemashups.com

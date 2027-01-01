@@ -1,15 +1,15 @@
 # NAME: China
 # POLICY: 全球直连
 # BEHAVIOR: classical
-# UPDATED: 2026-12-30 01:22:52 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 135
 # DOMAIN-KEYWORD: 237
-# DOMAIN-SUFFIX: 6302
+# DOMAIN-SUFFIX: 6308
 # IP-ASN: 1
 # IP-CIDR: 217
 # IP-CIDR6: 93
 # PROCESS-NAME: 12
-# TOTAL: 6997
+# TOTAL: 7003
 payload:
   - DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
   - DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -2619,6 +2619,7 @@ payload:
   - DOMAIN-SUFFIX,hpearx.com
   - DOMAIN-SUFFIX,hr-welink.com
   - DOMAIN-SUFFIX,hrcwelink.com
+  - DOMAIN-SUFFIX,hstong.com
   - DOMAIN-SUFFIX,hsz71.cn
   - DOMAIN-SUFFIX,html5mark.com
   - DOMAIN-SUFFIX,http.cn
@@ -3370,6 +3371,7 @@ payload:
   - DOMAIN-SUFFIX,mios.com.cn
   - DOMAIN-SUFFIX,miot-spec.org
   - DOMAIN-SUFFIX,mipay.com
+  - DOMAIN-SUFFIX,mipay.net
   - DOMAIN-SUFFIX,mipcdn.com
   - DOMAIN-SUFFIX,mipengine.com
   - DOMAIN-SUFFIX,mipengine.org
@@ -3391,6 +3393,7 @@ payload:
   - DOMAIN-SUFFIX,miui.cn
   - DOMAIN-SUFFIX,miui.com
   - DOMAIN-SUFFIX,miwifi.com
+  - DOMAIN-SUFFIX,mixiaojin.com
   - DOMAIN-SUFFIX,mixinshe.com
   - DOMAIN-SUFFIX,miyun.com
   - DOMAIN-SUFFIX,mjxpay.com
@@ -3425,6 +3428,7 @@ payload:
   - DOMAIN-SUFFIX,mszdld.cn
   - DOMAIN-SUFFIX,mszdld.com
   - DOMAIN-SUFFIX,mszdld.net
+  - DOMAIN-SUFFIX,mt.cn
   - DOMAIN-SUFFIX,mt3.com
   - DOMAIN-SUFFIX,mting.info
   - DOMAIN-SUFFIX,mtmyg.com
@@ -3804,6 +3808,7 @@ payload:
   - DOMAIN-SUFFIX,qgodb.com
   - DOMAIN-SUFFIX,qgodb.com.cn
   - DOMAIN-SUFFIX,qgyksr.com
+  - DOMAIN-SUFFIX,qiandai.com
   - DOMAIN-SUFFIX,qiandunvpn.com
   - DOMAIN-SUFFIX,qianqian.com
   - DOMAIN-SUFFIX,qianxun.com
@@ -4978,6 +4983,7 @@ payload:
   - DOMAIN-SUFFIX,tencentmdb.cn
   - DOMAIN-SUFFIX,tencentmdb.com
   - DOMAIN-SUFFIX,tencentmdb.com.cn
+  - DOMAIN-SUFFIX,tencentmeeting.cn
   - DOMAIN-SUFFIX,tencentmeeting.com
   - DOMAIN-SUFFIX,tencentmfa.cn
   - DOMAIN-SUFFIX,tencentmfa.com

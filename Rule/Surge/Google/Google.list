@@ -1,14 +1,14 @@
 # NAME: Google
 # POLICY: 谷歌服务
-# UPDATED: 2026-12-25 00:14:51 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 28
 # DOMAIN-KEYWORD: 8
-# DOMAIN-SUFFIX: 771
+# DOMAIN-SUFFIX: 773
 # IP-CIDR: 28
 # PROCESS-NAME: 8
 # URL-REGEX: 1
 # USER-AGENT: 3
-# TOTAL: 847
+# TOTAL: 849
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Google/Google.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/GoogleDrive/GoogleDrive.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/GoogleVoice/GoogleVoice.list
@@ -56,6 +56,7 @@ DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -557,6 +558,7 @@ DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
 DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlemashups.com

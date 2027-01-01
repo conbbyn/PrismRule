@@ -1,11 +1,11 @@
 # NAME: Porn
 # POLICY: 节点选择
-# UPDATED: 2026-12-23 00:28:52 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 6542
+# DOMAIN-SUFFIX: 6543
 # URL-REGEX: 1
-# TOTAL: 6548
+# TOTAL: 6549
 # SOURCE: https://raw.githubusercontent.com/laobanbiefangcu/ios_rule_script/master/rule/Surge/Porn/Porn.list
 DOMAIN,anime-rule34-world.b-cdn.net
 DOMAIN,misa-prod.s3.ap-northeast-1.amazonaws.com
@@ -3977,6 +3977,7 @@ DOMAIN-SUFFIX,nudekenya.com
 DOMAIN-SUFFIX,nudelive.com
 DOMAIN-SUFFIX,nudematurewomenpics.com
 DOMAIN-SUFFIX,nudemilfporn.com
+DOMAIN-SUFFIX,nudeov.com
 DOMAIN-SUFFIX,nudes7.com
 DOMAIN-SUFFIX,nudespree.com
 DOMAIN-SUFFIX,nudeteen.org

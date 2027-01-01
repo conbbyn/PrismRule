@@ -2,8 +2,8 @@
 
 - **策略组**：`节点选择`
 - **Behavior**：`classical`
-- **规则总数**：6547 条
-- **更新时间**：2026-12-23 00:28:52 UTC
+- **规则总数**：6548 条
+- **更新时间**：2027-01-01 01:26:58 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Clash/Porn/Porn.yaml
 
 ## Clash / Mihomo 配置
@@ -27,8 +27,8 @@ rules:
 |---|---:|
 | DOMAIN | 3 |
 | DOMAIN-KEYWORD | 2 |
-| DOMAIN-SUFFIX | 6542 |
-| **TOTAL** | **6547** |
+| DOMAIN-SUFFIX | 6543 |
+| **TOTAL** | **6548** |
 
 > 已自动过滤 Clash/Mihomo rule-provider 不支持的 Surge 专属规则（USER-AGENT / URL-REGEX / 复合 OR）共 **1** 条。
 

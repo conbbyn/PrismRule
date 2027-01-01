@@ -1,8 +1,8 @@
 # Game
 
 - **策略组**：`数字游戏`
-- **规则总数**：1549 条
-- **更新时间**：2026-12-25 03:42:24 UTC
+- **规则总数**：1552 条
+- **更新时间**：2027-01-01 01:26:58 UTC
 - **Raw 链接**：https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Game/Game.list
 
 ## Surge 配置
@@ -17,10 +17,10 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Gam
 |---|---:|
 | DOMAIN | 145 |
 | DOMAIN-KEYWORD | 4 |
-| DOMAIN-SUFFIX | 1325 |
+| DOMAIN-SUFFIX | 1328 |
 | IP-CIDR | 74 |
 | URL-REGEX | 1 |
-| **TOTAL** | **1549** |
+| **TOTAL** | **1552** |
 
 ## 来源列表
 
@@ -43,4 +43,4 @@ RULE-SET,https://raw.githubusercontent.com/conbbyn/PrismRule/main/Rule/Surge/Gam
 - [Sony](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Sony/Sony.list)
 - [Xbox](https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Xbox/Xbox.list)
 
-> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **742** 条规则。
+> 另外从参考库（MultiClientProxyCore / SynlenceRule）补充了 **745** 条规则。

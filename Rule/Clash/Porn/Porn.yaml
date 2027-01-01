@@ -1,11 +1,11 @@
 # NAME: Porn
 # POLICY: 节点选择
 # BEHAVIOR: classical
-# UPDATED: 2026-12-23 00:28:52 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 6542
-# TOTAL: 6547
+# DOMAIN-SUFFIX: 6543
+# TOTAL: 6548
 payload:
   - DOMAIN,anime-rule34-world.b-cdn.net
   - DOMAIN,misa-prod.s3.ap-northeast-1.amazonaws.com
@@ -3977,6 +3977,7 @@ payload:
   - DOMAIN-SUFFIX,nudelive.com
   - DOMAIN-SUFFIX,nudematurewomenpics.com
   - DOMAIN-SUFFIX,nudemilfporn.com
+  - DOMAIN-SUFFIX,nudeov.com
   - DOMAIN-SUFFIX,nudes7.com
   - DOMAIN-SUFFIX,nudespree.com
   - DOMAIN-SUFFIX,nudeteen.org

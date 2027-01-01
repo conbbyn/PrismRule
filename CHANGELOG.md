@@ -2,6 +2,124 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2027-01-01 09:26 (UTC+8)
+
+### AI (人工智能) [+30 / -0]
+
+- `+ DOMAIN-SUFFIX,acestudio.ai`
+- `+ DOMAIN-SUFFIX,akool.com`
+- `+ DOMAIN-SUFFIX,arcads.ai`
+- `+ DOMAIN-SUFFIX,arpeggi.io`
+- `+ DOMAIN-SUFFIX,boomy.com`
+- `+ DOMAIN-SUFFIX,captions-cdn.xyz`
+- `+ DOMAIN-SUFFIX,captions.ai`
+- `+ DOMAIN-SUFFIX,creatify.ai`
+- `+ DOMAIN-SUFFIX,d-id.com`
+- `+ DOMAIN-SUFFIX,flora.ai`
+- `+ DOMAIN-SUFFIX,florafauna.ai`
+- `+ DOMAIN-SUFFIX,hedra.com`
+- `+ DOMAIN-SUFFIX,kits.ai`
+- `+ DOMAIN-SUFFIX,kitsstorage.com`
+- `+ DOMAIN-SUFFIX,mirage.app`
+- `+ DOMAIN-SUFFIX,mubert.com`
+- `+ DOMAIN-SUFFIX,opus.pro`
+- `+ DOMAIN-SUFFIX,pollo.ai`
+- `+ DOMAIN-SUFFIX,runninghub.ai`
+- `+ DOMAIN-SUFFIX,submagic.co`
+- `+ DOMAIN-SUFFIX,submagic.pro`
+- `+ DOMAIN-SUFFIX,tdacestudio.com`
+- `+ DOMAIN-SUFFIX,traecdn.ai`
+- `+ DOMAIN-SUFFIX,weavy.ai`
+- `+ DOMAIN,arpeggi-prod-public.s3.us-west-2.amazonaws.com`
+- `+ DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com`
+- `+ DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com`
+- `+ DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com`
+- `+ DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com`
+- `+ DOMAIN,weave.figma.com`
+
+### Porn (节点选择) [+1 / -0]
+
+- `+ DOMAIN-SUFFIX,nudeov.com`
+
+### Google (谷歌服务) [+2 / -0]
+
+- `+ DOMAIN-SUFFIX,adsbygoogle.com`
+- `+ DOMAIN-SUFFIX,googlegroups.com`
+
+### Game (数字游戏) [+3 / -0]
+
+- `+ DOMAIN-SUFFIX,blzstatic.com`
+- `+ DOMAIN-SUFFIX,hyhudong.com`
+- `+ DOMAIN-SUFFIX,manjuu.com`
+
+### China (全球直连) [+6 / -0]
+
+- `+ DOMAIN-SUFFIX,hstong.com`
+- `+ DOMAIN-SUFFIX,mipay.net`
+- `+ DOMAIN-SUFFIX,mixiaojin.com`
+- `+ DOMAIN-SUFFIX,mt.cn`
+- `+ DOMAIN-SUFFIX,qiandai.com`
+- `+ DOMAIN-SUFFIX,tencentmeeting.cn`
+
+### ChinaMax_Domain (全球直连) [+47 / -9]
+
+- `+ .5dinc.com`
+- `+ .advantagex.co`
+- `+ .agentos-worker.net`
+- `+ .attrifytech.com`
+- `+ .bidmatrixdsp.com`
+- `+ .bigdataxy.com`
+- `+ .catarc.tech`
+- `+ .chiffonmai.cloud`
+- `+ .compass-fit.jp`
+- `+ .dwz0.cc`
+- `+ .eodeliver.com`
+- `+ .ezijing.com`
+- `+ .hainanyuanyu.com`
+- `+ .healthlinkiot.com`
+- `+ .heytapvideomode.com`
+- `+ .huazan.com`
+- `+ .iflypix.com`
+- `+ .kantai8.com`
+- `+ .kdfpy.com`
+- `+ .kingdeect.com`
+- `+ .kingdeepay.com`
+- `+ .leisudata.com`
+- `+ .microad.jp`
+- `+ .microad.net`
+- `+ .mingluji.com`
+- `+ .miniscloud.com`
+- `+ .moyincloud.com`
+- `+ .nassch.com`
+- `+ .nihaocdn.com`
+- `+ .packyapi.com`
+- `+ .qingyxr.com`
+- `+ .roai.cloud`
+- `+ .rtnsvc.com`
+- `+ .shangou.com`
+- `+ .spsspro.com`
+- `+ .tec-do.com`
+- `+ .tianheshiye.com`
+- `+ .wkfm.net`
+- `+ .xfb365.com`
+- `+ .xianyu.com`
+- `+ .xiaopeng.link`
+- `+ .xunfeihealthcare.com`
+- `+ .yonsuite.com`
+- `+ .yundeeiot.com`
+- `+ .yunmu.plus`
+- `+ .yxtv.online`
+- `+ .zmoyun.com`
+- `- .2233488aa7.shop`
+- `- .4488e4460a95a041.com`
+- `- .588fb105cf2606b5.com`
+- `- .77cr0ip236.com`
+- `- .c1a2.com`
+- `- .c9ec9c2f0c2de043.com`
+- `- .hj-dog.com`
+- `- .sbh15.com`
+- `- .zhainanfulishe.com`
+
 ## 2026-12-31 09:04 (UTC+8)
 
 ### ChinaMax_Domain (全球直连) [+0 / -10]

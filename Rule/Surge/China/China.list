@@ -1,16 +1,16 @@
 # NAME: China
 # POLICY: 全球直连
-# UPDATED: 2026-12-30 01:22:52 UTC
+# UPDATED: 2027-01-01 01:26:58 UTC
 # DOMAIN: 135
 # DOMAIN-KEYWORD: 237
-# DOMAIN-SUFFIX: 6302
+# DOMAIN-SUFFIX: 6308
 # IP-ASN: 1
 # IP-CIDR: 217
 # IP-CIDR6: 93
 # PROCESS-NAME: 12
 # URL-REGEX: 1
 # USER-AGENT: 41
-# TOTAL: 7039
+# TOTAL: 7045
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Game/TencentLoLMobile/TencentLoLMobile.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/Game/GameDownloadCN/GameDownloadCN.list
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/12306/12306.list
@@ -2653,6 +2653,7 @@ DOMAIN-SUFFIX,hotsoonzb.net
 DOMAIN-SUFFIX,hpearx.com
 DOMAIN-SUFFIX,hr-welink.com
 DOMAIN-SUFFIX,hrcwelink.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,hsz71.cn
 DOMAIN-SUFFIX,html5mark.com
 DOMAIN-SUFFIX,http.cn
@@ -3404,6 +3405,7 @@ DOMAIN-SUFFIX,mios.cn
 DOMAIN-SUFFIX,mios.com.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipcdn.com
 DOMAIN-SUFFIX,mipengine.com
 DOMAIN-SUFFIX,mipengine.org
@@ -3425,6 +3427,7 @@ DOMAIN-SUFFIX,miui-fxcse.avlyun.com
 DOMAIN-SUFFIX,miui.cn
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixinshe.com
 DOMAIN-SUFFIX,miyun.com
 DOMAIN-SUFFIX,mjxpay.com
@@ -3459,6 +3462,7 @@ DOMAIN-SUFFIX,msstatic.com
 DOMAIN-SUFFIX,mszdld.cn
 DOMAIN-SUFFIX,mszdld.com
 DOMAIN-SUFFIX,mszdld.net
+DOMAIN-SUFFIX,mt.cn
 DOMAIN-SUFFIX,mt3.com
 DOMAIN-SUFFIX,mting.info
 DOMAIN-SUFFIX,mtmyg.com
@@ -3838,6 +3842,7 @@ DOMAIN-SUFFIX,qgodb.cn
 DOMAIN-SUFFIX,qgodb.com
 DOMAIN-SUFFIX,qgodb.com.cn
 DOMAIN-SUFFIX,qgyksr.com
+DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,qiandunvpn.com
 DOMAIN-SUFFIX,qianqian.com
 DOMAIN-SUFFIX,qianxun.com
@@ -5012,6 +5017,7 @@ DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmdb.cn
 DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmdb.com.cn
+DOMAIN-SUFFIX,tencentmeeting.cn
 DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmfa.cn
 DOMAIN-SUFFIX,tencentmfa.com
@@ -6743,13 +6749,13 @@ USER-AGENT,AcFun*
 USER-AGENT,baiduyinyue
 USER-AGENT,bili-inter*
 USER-AGENT,bili*
-USER-AGENT,bilibili*
 USER-AGENT,Bilibili*
+USER-AGENT,bilibili*
 USER-AGENT,Domestic Media*
 USER-AGENT,DomesticMedia*
 USER-AGENT,iQiyi*
-USER-AGENT,iQiYi*
 USER-AGENT,iQIYI*
+USER-AGENT,iQiYi*
 USER-AGENT,live4iphone*
 USER-AGENT,MGTV*
 USER-AGENT,MicroMessenger*
@@ -6770,8 +6776,8 @@ USER-AGENT,walkman*
 USER-AGENT,WeChat*
 USER-AGENT,WeTV*
 USER-AGENT,xiami*
-USER-AGENT,Youku*
 USER-AGENT,youku*
+USER-AGENT,Youku*
 USER-AGENT,YYeTs*
 IP-ASN,132203,no-resolve
 IP-CIDR,1.82.220.0/24,no-resolve
