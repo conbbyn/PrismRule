@@ -1,9 +1,9 @@
 # NAME: ChinaMax_Domain
 # POLICY: 全球直连
-# UPDATED: 2027-01-01 01:26:58 UTC
+# UPDATED: 2027-01-02 01:15:05 UTC
 # DOMAIN: 271
-# DOMAIN-SUFFIX: 111190
-# TOTAL: 111461
+# DOMAIN-SUFFIX: 111181
+# TOTAL: 111452
 # SOURCE: https://raw.githubusercontent.com/conbbyn/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax_Domain.list
 # SOURCE: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt
 .0.zone
@@ -1002,7 +1002,6 @@
 .10010hb.net
 .10010js.com
 .10010ll.com
-.10010mx.com
 .10010nm.com
 .1001g.com
 .1001hw.com
@@ -2398,7 +2397,6 @@
 .1shangbiao.com
 .1shoucang.com
 .1sj.tv
-.1smart.org
 .1sohu.com
 .1speaking.com
 .1st56.com
@@ -7468,7 +7466,6 @@
 .89uu.com
 .8a.hk
 .8a10847841cdf19b.com
-.8ab113871fb000b2.com
 .8ah.cc
 .8aza.com
 .8b2.net
@@ -24719,7 +24716,6 @@
 .ctlcdn.net
 .ctlife.tv
 .ctma.net
-.ctmcdn.com
 .ctmcdn.net
 .ctmcq.com
 .ctmgid.com
@@ -26978,7 +26974,6 @@
 .dhkq120.com
 .dhkqyy.com
 .dhl-y.info
-.dhl8o3x5.bond
 .dhlfki.shop
 .dhlijg.bond
 .dhlvux.asia
@@ -67561,7 +67556,6 @@
 .nwifyuz.com
 .nwiztech.com
 .nwncd.com
-.nwovo.com
 .nwshotel.com
 .nwzg.net
 .nx-sc.com
@@ -84102,7 +84096,6 @@
 .talkingchina.com
 .talkwithtrend.com
 .talkyun.com
-.talldns.com
 .talldns.net
 .tallgu.com
 .talmdhome.com
@@ -89915,7 +89908,6 @@
 .vnlin.com
 .vnnox.com
 .vnpy.com
-.vnvn33.com
 .vo0.site
 .voa365.com
 .vobao.com
@@ -101492,7 +101484,6 @@
 .youqizhan.com
 .youqo.com
 .youqoo.net
-.youqu.in
 .youquhui.com
 .your360loans.com
 .your724sports.com

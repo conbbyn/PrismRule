@@ -1,6 +1,6 @@
 # NAME: Game
 # POLICY: 数字游戏
-# UPDATED: 2027-01-01 01:26:58 UTC
+# UPDATED: 2027-01-02 01:15:05 UTC
 # DOMAIN: 145
 # DOMAIN-KEYWORD: 4
 # DOMAIN-SUFFIX: 1328
@@ -1502,7 +1502,7 @@ DOMAIN-KEYWORD,epicgames
 DOMAIN-KEYWORD,steambroadcast
 DOMAIN-KEYWORD,steamstore
 DOMAIN-KEYWORD,steamuserimages
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)
 IP-CIDR,103.10.124.0/23,no-resolve
 IP-CIDR,103.28.54.0/24,no-resolve
 IP-CIDR,103.4.114.233/32,no-resolve

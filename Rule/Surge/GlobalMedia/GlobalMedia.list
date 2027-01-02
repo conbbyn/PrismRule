@@ -1,6 +1,6 @@
 # NAME: GlobalMedia
 # POLICY: 环球影视
-# UPDATED: 2026-12-25 00:14:51 UTC
+# UPDATED: 2027-01-02 01:15:05 UTC
 # DOMAIN: 80
 # DOMAIN-KEYWORD: 13
 # DOMAIN-SUFFIX: 872
@@ -1023,7 +1023,7 @@ PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone
 PROCESS-NAME,com.vuclip.viu
 PROCESS-NAME,TV
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\d+)?(?:/|$)
+URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$)
 URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/
 USER-AGENT,*Max*
 USER-AGENT,AbemaTV*

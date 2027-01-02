@@ -2,6 +2,30 @@
 
 记录每次自动更新与手动增删的具体规则变动（北京时间 UTC+8，仅保留最近 60 次记录）。
 
+## 2027-01-02 09:15 (UTC+8)
+
+### GlobalMedia (环球影视) [+1 / -1]
+
+- `+ URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$)`
+- `- URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\d+)?(?:/|$)`
+
+### Game (数字游戏) [+1 / -1]
+
+- `+ URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)`
+- `- URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)`
+
+### ChinaMax_Domain (全球直连) [+0 / -9]
+
+- `- .10010mx.com`
+- `- .1smart.org`
+- `- .8ab113871fb000b2.com`
+- `- .ctmcdn.com`
+- `- .dhl8o3x5.bond`
+- `- .nwovo.com`
+- `- .talldns.com`
+- `- .vnvn33.com`
+- `- .youqu.in`
+
 ## 2027-01-01 09:26 (UTC+8)
 
 ### AI (人工智能) [+30 / -0]
